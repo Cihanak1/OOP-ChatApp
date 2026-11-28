@@ -20,6 +20,8 @@ Visual Studio'da projeyi açıp F5'e basarak çalıştırabilirsiniz.
 
 ![Sohbet](screenshots/chat.png)
 
+![Karşılıklı Mesajlaşma Testi](screenshots/chat2.png)
+
 ## Öğrenci Bilgileri
 
 - **Ad Soyad:** Cihan Akalın
